@@ -109,3 +109,22 @@ Could remember as:
 
 ## Relational Model
 
+- Extension $\approx$ Relation of a Schema a.k.a relation state
+	- Set of all instantiations that are true
+	- Techincally, any combination of tuples from the set of cross-domain permutations (that satisfies constraints) is a valid relation
+	- Current relation state is the set of tuples that represent truth valued propositions
+		- These form the facts, defining truth
+- Closed World Assumption
+	- What is not currently known to be true (in the DB) is assumed to be False
+
+![[Pasted image 20261202170503.png]]
+
+## Compared to Relational Algebra
+
+- Relational Algebra defines a standard for defining queries
+	- Expressive power of query languages can be compared against it
+		- Relational completeness
+	- Relational Calculus turns out to offer the same expressive power
+		- But RC is declarative rather than procedural
+
+## Relational Calculus 
