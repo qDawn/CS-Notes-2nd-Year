@@ -155,3 +155,17 @@ Could remember as:
 
 ## TRC Basics and DB Queries
 
+- Tuple variables range over all possible tuples
+- Need to specify explicitly which relation a tuple comes from
+- Atomic formulas
+	- R($t_i$) where R is a relation name and $t_i$ is a tuple variable
+	- ($t_i \cdot A$ <b> op</b> $t_{j}\cdot B$) with $op \in \{=,<,\leq,>,\geq,\neq\}$
+	- ($t_i \cdot A$ <b> op</b> c) or ( c <b> op</b> $t_{i}\cdot A$) with $op \in \{=,<,\leq,>,\geq,\neq\}$ and c is constant
+- Compound Formulas
+	- NOT(F)  
+	- $F_{1} \text{ OR } F_{2}$
+	- $F_{1} \text{AND} F_{2}$
+	- ($\forall t$) F
+	- $(\exists t)F$
+
+![[Pasted image 20261202173343.png]]
