@@ -128,3 +128,30 @@ Could remember as:
 		- But RC is declarative rather than procedural
 
 ## Relational Calculus 
+
+- Two types of RC:
+	- Tuple Relational Calculus (Edgar F. Codd)
+	- Domain Relational Calculus (Michel Lacroix and Alain Pirotte)
+- Statements in RC are declaritive expressions, they 
+	- Are True or False
+	- Contain Variables that can be instantiated and quantified
+	- Describe relationships among entities
+	- Can be used to represent valid data records (tuples)
+
+## Tuple Relational Calculus (TRC)
+
+- To define queries with RC, we need to define three things:
+	- The relation over which tuple variables operate 
+		- The range relation
+	- The condition used to select tuples (i.e. values of tuple variables) from the relation
+		- The tuples making the condition true will be selected
+		- Conditions are attributes referred to as 'formulas'
+	- The desired (attributes) to be retrieved per each selected tuple
+
+- (Restricted) first order logic formula over tuples
+- {$t_{1}\cdot A_{1},t_{2}\cdot A_{2},\dots,t_{n}\cdot A_{n}\mid COND(t_{1},\dots,t_{n})$}
+- Where COND($t_{1},\dots,t_{2}$) is a formula (shape to be defined soon)
+	- with $t_{1},\dots,t_{n}$ as free variables
+
+## TRC Basics and DB Queries
+
