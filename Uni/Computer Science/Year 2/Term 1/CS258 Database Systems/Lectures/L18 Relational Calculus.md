@@ -169,3 +169,16 @@ Could remember as:
 	- $(\exists t)F$
 
 ![[Pasted image 20261202173343.png]]
+
+## Tuple Variables
+- Conditions are either specifying 
+	- The range relation
+	- A selection condition (like Relational Algebra)
+	- A (inner) join condition (like Relational Algebra)
+- Attributes preciding '$\mid$' are essentially:
+	- Equivalent to the projection Relation Algebra operator
+![[Pasted image 20261202173618.png]]
+
+## TRC comparison to SQL
+
+![[Pasted image 20261202173641.png]]
