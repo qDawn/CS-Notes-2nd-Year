@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L2 Conditional Probability, Chain Rule & Independence.md",
+                "file": "Computer Science/Year 2/Term 1/CS258 Database Systems/Lectures/L18 Relational Calculus.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "L2 Conditional Probability, Chain Rule & Independence"
+              "title": "L18 Relational Calculus"
             }
           }
         ]
@@ -200,8 +200,8 @@
   },
   "active": "9de73f563b0d7c24",
   "lastOpenFiles": [
-    "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L1 Sample Spaces, Axioms & Intersecting Events.md",
     "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L2 Conditional Probability, Chain Rule & Independence.md",
+    "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L1 Sample Spaces, Axioms & Intersecting Events.md",
     "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L10 Normal Distribution, CLT & The Poisson Process.md",
     "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L9 Joint & Conditional Continuous R.V.s.md",
     "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L8 Continuous Random Variables & Memorylessness.md",
