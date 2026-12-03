@@ -182,3 +182,56 @@ Could remember as:
 ## TRC comparison to SQL
 
 ![[Pasted image 20261202173641.png]]
+
+## Quantification: Existential and Universal
+
+$(\exists )F$ is true if and only if F is true for some t
+$(\forall)F$ is true if and only if F is true for all t
+
+- Free Variables
+	- can take on any value
+- Bound variables (with $\forall,\exists$)
+	- fixed within scope of quantifier
+
+![[Pasted image 20261203210023.png]]
+
+![[Pasted image 20261203210041.png]]
+
+![[Pasted image 20261203210142.png]]
+
+![[Pasted image 20261203210233.png]]
+
+![[Pasted image 20261203210242.png]]
+
+## Quantifier Rules
+
+![[Pasted image 20261203210352.png]]
+
+## Quantifications
+
+- Employees who work on some project controlled by Department 4
+	- Done
+- Employees who work on all projects controlled by Department 4
+	- Trickier 
+	- We need to digress for a bit
+
+## Logical Implication
+
+Need to think about implication($\implies$)
+- $a\implies b$
+- Antecedent $\implies$ Consequent
+- Think of it as a promise, if a happens, then b will definitely happen
+- For example, Heavy snow $\implies$ Business closed
+- What does it mean when a is false
+	- We don't know
+	- If no heavy snow, the business can be closed or open
+	- In fact, we don't care - imlpication still satsified (not disproved)
+
+## Making an equivalence for implies
+
+![[Pasted image 20261203210712.png]]
+
+![[Pasted image 20261203210744.png]]
+
+## Universal Quantification
+

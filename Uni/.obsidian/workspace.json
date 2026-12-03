@@ -80,8 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 452.5,
-    "collapsed": true
+    "width": 452.5
   },
   "right": {
     "id": "a0b8bdcd4365e6ad",
@@ -198,16 +197,21 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "9de73f563b0d7c24",
+  "active": "e4a82ace1c597b3a",
   "lastOpenFiles": [
-    "Pasted image 20261202173641.png",
-    "Pasted image 20261202173618.png",
-    "Pasted image 20261202173343.png",
-    "Pasted image 20261202170503.png",
+    "Computer Science/Year 2/Term 1/CS258 Database Systems/Diagrams & Media/Pasted image 20261203210744.png",
+    "Computer Science/Year 2/Term 1/CS258 Database Systems/Diagrams & Media/Pasted image 20261203210712.png",
+    "Computer Science/Year 2/Term 1/CS258 Database Systems/Diagrams & Media/Pasted image 20261203210352.png",
+    "Computer Science/Year 2/Term 1/CS258 Database Systems/Diagrams & Media/Pasted image 20261203210242.png",
+    "Computer Science/Year 2/Term 1/CS258 Database Systems/Diagrams & Media/Pasted image 20261203210233.png",
+    "Computer Science/Year 2/Term 1/CS258 Database Systems/Diagrams & Media/Pasted image 20261203210142.png",
+    "Computer Science/Year 2/Term 1/CS258 Database Systems/Diagrams & Media/Pasted image 20261203210041.png",
+    "Computer Science/Year 2/Term 1/CS258 Database Systems/Diagrams & Media/Pasted image 20261203210023.png",
+    "Computer Science/Year 2/Term 1/CS258 Database Systems/Diagrams & Media/Pasted image 20261202173641.png",
+    "Computer Science/Year 2/Term 1/CS258 Database Systems/Diagrams & Media/Pasted image 20261202173618.png",
+    "Computer Science/Year 2/Term 1/CS258 Database Systems/Diagrams & Media/Pasted image 20261202173343.png",
     "Dashboard/Plan.canvas",
     "Computer Science/Year 2/Term 1/CS258 Database Systems/Lectures/L18 Relational Calculus.md",
-    "Computer Science/Year 2/Term 1/CS258 Database Systems/Diagrams & Media/Pasted image 20261202153931.png",
-    "Computer Science/Year 2/Term 1/CS258 Database Systems/Diagrams & Media/Pasted image 20261202153332.png",
     "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L2 Conditional Probability, Chain Rule & Independence.md",
     "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L1 Sample Spaces, Axioms & Intersecting Events.md",
     "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L10 Normal Distribution, CLT & The Poisson Process.md",
@@ -222,11 +226,6 @@
     "Computer Science/Year 2/Term 1/CS258 Database Systems/Coursework/Plan.md",
     "Computer Science/Year 2/Term 1/CS258 Database Systems/Coursework/Notes.md",
     "Computer Science/Year 2/Term 1/CS258 Database Systems/Lectures/L17 Relational Algebra.md",
-    "Computer Science/Year 2/Term 1/CS258 Database Systems/Diagrams & Media/Pasted image 20261127183722.png",
-    "Computer Science/Year 2/Term 1/CS258 Database Systems/Diagrams & Media/Pasted image 20261127182951.png",
-    "Computer Science/Year 2/Term 1/CS258 Database Systems/Diagrams & Media/Pasted image 20261127182552.png",
-    "Computer Science/Year 2/Term 1/CS258 Database Systems/Diagrams & Media/Pasted image 20261127192317.png",
-    "Computer Science/Year 2/Term 1/CS258 Database Systems/Diagrams & Media/Pasted image 20261127192255.png",
     "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Problem Set/Problem Set 5.md",
     "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Problem Set/Problem Set 4.md",
     "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Problem Set/Problem Set 1.md",
