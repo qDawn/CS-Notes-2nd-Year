@@ -6,19 +6,39 @@
       {
         "id": "c8f7d87a0ce72b2a",
         "type": "tabs",
+        "dimension": 55.54775280898876,
         "children": [
           {
             "id": "9de73f563b0d7c24",
             "type": "leaf",
             "state": {
+              "type": "pdf",
+              "state": {
+                "file": "Computer Science/Year 2/Term 1/CS258 Database Systems/Coursework/cs258-assessment-2026-2.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "cs258-assessment-2026-2"
+            }
+          }
+        ]
+      },
+      {
+        "id": "4bcb29b03a00a1ca",
+        "type": "tabs",
+        "dimension": 44.45224719101123,
+        "children": [
+          {
+            "id": "368afce82383325d",
+            "type": "leaf",
+            "state": {
               "type": "markdown",
               "state": {
-                "file": "Computer Science/Year 2/Term 1/CS258 Database Systems/Lectures/L18 Relational Calculus.md",
+                "file": "Computer Science/Year 2/Term 1/CS258 Database Systems/Coursework/Notes.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "L18 Relational Calculus"
+              "title": "Notes"
             }
           }
         ]
@@ -80,8 +100,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 452.5,
-    "collapsed": true
+    "width": 452.5
   },
   "right": {
     "id": "a0b8bdcd4365e6ad",
@@ -198,8 +217,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "9de73f563b0d7c24",
+  "active": "368afce82383325d",
   "lastOpenFiles": [
+    "Computer Science/Year 2/Term 1/CS258 Database Systems/Coursework/cs258-assessment-2026-2.pdf",
+    "Computer Science/Year 2/Term 1/CS258 Database Systems/Coursework/Notes.md",
+    "Computer Science/Year 2/Term 1/CS258 Database Systems/Lectures/L18 Relational Calculus.md",
     "Computer Science/Year 2/Term 1/CS258 Database Systems/Diagrams & Media/Pasted image 20261203213914.png",
     "Computer Science/Year 2/Term 1/CS258 Database Systems/Diagrams & Media/Pasted image 20261203213906.png",
     "Computer Science/Year 2/Term 1/CS258 Database Systems/Diagrams & Media/Pasted image 20261203213857.png",
@@ -210,9 +232,7 @@
     "Computer Science/Year 2/Term 1/CS258 Database Systems/Diagrams & Media/Pasted image 20261203213105.png",
     "Computer Science/Year 2/Term 1/CS258 Database Systems/Diagrams & Media/Pasted image 20261203213045.png",
     "Computer Science/Year 2/Term 1/CS258 Database Systems/Diagrams & Media/Pasted image 20261203213037.png",
-    "Computer Science/Year 2/Term 1/CS258 Database Systems/Diagrams & Media/Pasted image 20261203213025.png",
     "Dashboard/Plan.canvas",
-    "Computer Science/Year 2/Term 1/CS258 Database Systems/Lectures/L18 Relational Calculus.md",
     "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L2 Conditional Probability, Chain Rule & Independence.md",
     "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L1 Sample Spaces, Axioms & Intersecting Events.md",
     "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L10 Normal Distribution, CLT & The Poisson Process.md",
@@ -225,7 +245,6 @@
     "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L3 Law of Total Probability & Bayes' Law.md",
     "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L0 Introduction.md",
     "Computer Science/Year 2/Term 1/CS258 Database Systems/Coursework/Plan.md",
-    "Computer Science/Year 2/Term 1/CS258 Database Systems/Coursework/Notes.md",
     "Computer Science/Year 2/Term 1/CS258 Database Systems/Lectures/L17 Relational Algebra.md",
     "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Problem Set/Problem Set 5.md",
     "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Problem Set/Problem Set 4.md",
@@ -245,7 +264,6 @@
     "Computer Science/Year 2/Term 1/CS258 Database Systems/Coursework",
     "Computer Science/Year 2/Term 1/CS260 Algorithms/Resources/Past Papers/cs260_2025.pdf",
     "Computer Science/Year 2/Term 1/CS260 Algorithms/Resources/Past Papers/cs260_2016.pdf",
-    "Computer Science/Year 2/Term 1/CS260 Algorithms/Resources/Past Papers/cs243_2013.pdf",
-    "Computer Science/Year 2/Term 1/CS260 Algorithms/Resources/Past Papers/c260_20220_ans.pdf"
+    "Computer Science/Year 2/Term 1/CS260 Algorithms/Resources/Past Papers/cs243_2013.pdf"
   ]
 }
