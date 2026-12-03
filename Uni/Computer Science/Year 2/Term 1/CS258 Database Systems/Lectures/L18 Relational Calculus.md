@@ -235,3 +235,41 @@ Need to think about implication($\implies$)
 
 ## Universal Quantification
 
+![[Pasted image 20261203213025.png]]
+
+![[Pasted image 20261203213037.png]]
+
+![[Pasted image 20261203213045.png]]
+
+## Full Formula
+
+![[Pasted image 20261203213105.png]]
+
+## More Examples
+
+![[Pasted image 20261203213117.png]]
+
+![[Pasted image 20261203213125.png]]
+
+## Safety
+
+- RC expression is safe if it's guaranteed to return a finite number of tuples
+- Safety is achieved when all the values are attribute values for one of the relations explicity mentioned in the defining formula (or constants)
+
+The expressions considered earlier are all safe
+
+Unsafe: {t $\mid$ NOT (EMPLOYEE(T))}
+
+<b>Fact: Safe expressions are equivalent to relational algebra</b>
+
+## Domain Relational Calculus
+
+- Tuple Relational Calculus: Variables range over Tuples
+- Domain Relational Calculus: Variables range over Attribute Domains
+
+$\{x_{1},\dots,x_{n} \mid COND(X_{1},\dots,x_{n})\}$
+
+Where COND is a formula of conditions
+
+- Only the desired attributes (to the left of $\mid$) are allowed to be free varaibles in COND
+- But it may have some other (bound) variables
