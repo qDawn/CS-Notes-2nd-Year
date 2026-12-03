@@ -273,3 +273,35 @@ Where COND is a formula of conditions
 
 - Only the desired attributes (to the left of $\mid$) are allowed to be free varaibles in COND
 - But it may have some other (bound) variables
+
+## DRC Basics
+
+- Atomic Formulas
+	- R($x_{1}, \dots,x_{k}$) where R is a relation name of arity k
+	- Sometimes written without commas for brevity
+	- ($x_{i}\text{ op }x_{j}$) with $op \in \{=.>.\leq,>,\geq,\neq \}$
+	- ($t_i$ <b> op</b> c) or ( c <b> op</b> $x_{i}$) with $op \in \{=,<,\leq,>,\geq,\neq\}$ and c is constant
+- Compound Formulas
+	- NOT(F)  
+	- $F_{1} \text{ OR } F_{2}$
+	- $F_{1} \text{AND} F_{2}$
+	- ($\forall x$) F
+	- $(\exists x)F$
+## Examples
+
+![[Pasted image 20261203213841.png]]
+
+![[Pasted image 20261203213848.png]]
+
+![[Pasted image 20261203213857.png]]
+
+![[Pasted image 20261203213906.png]]
+
+![[Pasted image 20261203213914.png]]
+
+## Codd's Theorem
+
+- Codd's Theorem: Relational Algebra and Relational Calculus are equivalent in their expressive power
+- Languages equivalent in expressive power to Relational Algebra are known as relationally complete
+	- SQL 
+	- Relational Calculus
