@@ -38,3 +38,9 @@ Since Axiom 1 guarantees $P\{E\cap F \geq 0\}$, dropping the subtracted overlap 
 
 
 2. **Mini-Practice:** Three servers crash with probabilities , , and in a given hour, with unknown dependence. What is the tightest guaranteed upper bound on the probability that at least one server crashes?
+
+## Practice Questions
+
+1. E = {Even} = {2,4,6}, F = {prime} = {2,3,5} the union of the two is {2,3,4,5,6} = 5/6
+2. If $E\subseteq F$ then, P(E) $\leq$ P(F) with axiom 3 If E $\subseteq$ F then F = $E \cup G$  in which G is the remainding F, that means that P(E) must be larger than P(F) as P(F) = P(E) + P(G)
+3. 3-1.2 = 1.8 so 1.8/4 , P(X=2) = 0 because it is continuos 
