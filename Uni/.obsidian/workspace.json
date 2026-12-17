@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Computer Science/Year 2/Term 1/CS260 Algorithms/CW/CW2.md",
+                "file": "Computer Science/Year 2/Term 1/CS258 Database Systems/Lectures/L19 Prepared Statements.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "CW2"
+              "title": "L19 Prepared Statements"
             }
           }
         ]
@@ -80,7 +80,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 452.5
+    "width": 452.5,
+    "collapsed": true
   },
   "right": {
     "id": "a0b8bdcd4365e6ad",
@@ -199,7 +200,12 @@
   },
   "active": "a05fe4453d6b52a8",
   "lastOpenFiles": [
+    "Pasted image 20261217234247.png",
+    "Pasted image 20261217234223.png",
+    "Pasted image 20261217234017.png",
+    "Pasted image 20261217233947.png",
     "Computer Science/Year 2/Term 1/CS260 Algorithms/CW/CW2.md",
+    "Computer Science/Year 2/Term 1/CS258 Database Systems/Lectures/L19 Prepared Statements.md",
     "Computer Science/Year 2/Term 1/CS260 Algorithms/CW",
     "Computer Science/Year 2/Term 1/CS276 Video Game Design and Dev/Lectures/L4 - Loops.md",
     "Computer Science/Year 2/Term 1/CS276 Video Game Design and Dev/Lectures/L1 Introduction.md",
@@ -221,9 +227,6 @@
     "Computer Science/Year 2/Term 1/CS258 Database Systems/Diagrams & Media/Pasted image 20261203213841.png",
     "Computer Science/Year 2/Term 1/CS258 Database Systems/Diagrams & Media/Pasted image 20261203213125.png",
     "Computer Science/Year 2/Term 1/CS258 Database Systems/Diagrams & Media/Pasted image 20261203213117.png",
-    "Computer Science/Year 2/Term 1/CS258 Database Systems/Diagrams & Media/Pasted image 20261203213105.png",
-    "Computer Science/Year 2/Term 1/CS258 Database Systems/Diagrams & Media/Pasted image 20261203213045.png",
-    "Computer Science/Year 2/Term 1/CS258 Database Systems/Diagrams & Media/Pasted image 20261203213037.png",
     "Dashboard/Plan.canvas",
     "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L8 Continuous Random Variables & Memorylessness.md",
     "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L7 Variance, Higher Moments, Random Sums & Inequalities.md",
@@ -236,8 +239,6 @@
     "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Problem Set/Problem Set 5.md",
     "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Problem Set/Problem Set 4.md",
     "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Problem Set/Problem Set 1.md",
-    "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Problem Set/Problem Set 2.md",
-    "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Problem Set/Problem Set 0.md",
     "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Resources/Past Papers/cs275_2026.pdf",
     "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Resources/Past Papers/cs275_2025.pdf",
     "WHACK",
