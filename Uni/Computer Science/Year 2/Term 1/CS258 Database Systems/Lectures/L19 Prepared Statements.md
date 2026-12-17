@@ -59,3 +59,30 @@ DBMS has seperation between:
 
 ## Advantages of Prep Statements
 
+Parameters can't be executed as code
+- Query plan ahs already been compiled
+- No need to remove keywords or escape characters
+	- And less complex, error prone
+- Therefore immune to SQL injection attacks
+
+Query is parsed/compiled once then executed multiple times
+- For larger numbers of execute and more complex queries, this can be considerable performance advantage
+
+![[Pasted image 20261217234946.png]]
+
+## More Mitigations
+
+Only provide applications / users with the necessary permissions
+- We'll talk about GRANTing access later in the module
+
+Keep the schema secret so people can't guess table/column names
+- Don't rely on this alone - it's Security by Obscurity!
+- Attackers send thousands of guesses, they might guess it anyway
+- Doesn't help with projects that publish the schema for good reason
+	- e.g Open Source projects
+
+Keep errors vague - not techincally detailed
+- Don't tell the user that's an invalid value for the 'username' column
+	- Because now they know there's a username column
+- Sort of similar obscurity as above
+	- But usually better not to describe too many errors
