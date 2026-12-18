@@ -86,3 +86,7 @@ Keep errors vague - not techincally detailed
 	- Because now they know there's a username column
 - Sort of similar obscurity as above
 	- But usually better not to describe too many errors
+
+## Funny 
+
+![[Pasted image 20261218235454.png]]
