@@ -1,0 +1,69 @@
+
+## Database Security Concepts
+
+- Systems e.g. Where to handle security (Hardware/Software/Database)
+- Law (Definitions of Legal/Ethical conduct)
+- Ethics
+- Politics
+- Society
+
+## Threats to Databases
+
+- Confidentialilty 
+	- Protect against unauthorised disclosure
+- Integrity
+	- Protect against unauthorised change or data corruption
+- Availability
+	- Protect right ot data access (e.g. stop 'denial of service')
+
+(CIA Triad from CS140)
+
+
+## Protection Mechanisms
+
+Access Control 
+- Who and How (what can individuals do with their access)
+Inference Control
+- Provide access to statistics about the data but not actual data
+Flow Control
+- Prevent data being read from a protected area
+- then written into an unprotected area
+Encryption 
+- Encrupt in DB and only allow certain entities the key
+- How could it be searched?
+- Data encrypted 'at rest' or just 'in transit'
+
+## Database Security : DBA
+
+- DBMS has Database Security and Authorisation Subsystem
+- Two types of DB Security Mechanisms:
+	- Discretionary
+		- Grant/Revoke Access Priveleges
+	- Mandatory
+		- Enforce classification levels for users and data items
+- Database Administrator
+	- In charge of DB management including security
+		- Account Creation
+		- Privelege Granting(Discretionaray)
+		- Privelege Revocation(Discretionary)
+		- Security Level Assignment (Mandatory)
+
+## Security Reviews
+
+System Logs
+- Logs entry for each operation applied to the database
+- Used to recover from transaction failure or system crash
+- Used for security purposes as an audit trail
+
+Database Audit
+- Performed after suspicious activities detected
+- Review the log
+	- Consider all accesses and operations applied during a certain period
+
+
+## Discretionary Access Control
+
+Can use query language to GRANT and REVOKE priveleges
+
+Types of priveleges:
+- Account level
