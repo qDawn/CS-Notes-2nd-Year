@@ -67,3 +67,16 @@ Can use query language to GRANT and REVOKE priveleges
 
 Types of priveleges:
 - Account level
+	- Priveleges that account has (commands they can run)
+		- CREATE SCHEMA 
+		- CREATE TABLE
+		-  CREATE VIEW
+		- DROP
+		- ALTER
+		- SELECT
+		- UPDATE
+- Relation level
+	- Access to each individual relation or view
+	- e.g some accounts might have SELECT permissions
+	- other might have SELECT/INSERT/UPDATE/DELETE
+- 
