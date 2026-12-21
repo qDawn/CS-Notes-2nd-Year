@@ -84,4 +84,11 @@ Types of priveleges:
 ## Relation Level (and Views Level)
 
 Follows the access matrix model
-- rows
+- rows(subjects)
+- columns(objects)
+- M(i,j) represents the types of priveleges that subject i holds on object j
+
+![[Pasted image 20261221183405.png]]
+
+## Privelege Control
+
