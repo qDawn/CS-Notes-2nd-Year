@@ -79,4 +79,9 @@ Types of priveleges:
 	- Access to each individual relation or view
 	- e.g some accounts might have SELECT permissions
 	- other might have SELECT/INSERT/UPDATE/DELETE
-- 
+
+
+## Relation Level (and Views Level)
+
+Follows the access matrix model
+- rows
