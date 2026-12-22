@@ -92,3 +92,15 @@ Follows the access matrix model
 
 ## Privelege Control
 
+- Each relation is assigned an owner account
+- Usually the account that created the relation
+- Owner of a relation is given all priveleges on that relation
+
+<b> SQL </b>
+- Can assign an owner to whole schema
+	- Colleciton of tables/views/procedures, etc.
+	- Can have multiple schemas within a database
+		- (a bit like a namespace/subfolder)
+- Owner can pass priveleges on any of the relations to other users
+- CREATE SCHEMA example AUTHORIZATION jonny
+
