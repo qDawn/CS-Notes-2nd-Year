@@ -104,3 +104,52 @@ Follows the access matrix model
 - Owner can pass priveleges on any of the relations to other users
 - CREATE SCHEMA example AUTHORIZATION jonny
 
+## Granting SQL Priveleges
+
+- Retrieval
+	- SELECT
+- Modification
+	- INSERT
+	- UPDATE
+	- DELETE
+- Referencing
+	- REFERENCES
+
+```  postgresql
+GRANT SELECT ON table_name TO username
+GRANT UPDATE ON table_name TO username
+```
+## Views for DAC
+
+- Views also useful for DAC
+	- Suppose we want someone to only have access to some attributes of table1
+	- Rather than granting SELECT on table1, create a VIEW of those attributes
+	- Then grant SELECT on the VIEW
+- Grating priveleges on views similar to granting priveleges on tables
+
+``` PostgreSQL
+CREATE VIEW species_name_marine AS
+SELECT scientificname, commonname FROM
+species_details WHERE habitat = 'marine'
+GRANT SELECT on species_names_marine TO website
+```
+
+## Revocation and Propagation of Priveleges 
+
+- Sometimes priveleges granted temporarily 
+- So we cancel/revoke them with REVOKE
+
+- GRANT OPTION allows to grant(propogate) same priveleges to others
+- So priveleges may be granted without knowledge of owner 
+- If a privelege revoked, also revoked for the propagations based on it
+
+- U1 grants privilege to U2 and U2 grants privilege to U3 and U1 revokes it
+	- Then U3 will also lose the privilege
+- What if U3 had received the same privilege also from another U4?
+	- Then U3 would keep the privelege
+
+### Example
+![[Pasted image 20261222194843.png]]![[Pasted image 20261222194858.png]]
+
+## Propagation Limit
+
