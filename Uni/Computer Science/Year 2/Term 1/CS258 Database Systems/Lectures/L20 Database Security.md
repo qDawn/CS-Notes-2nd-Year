@@ -167,3 +167,8 @@ GRANT SELECT on species_names_marine TO website
 
 ## Mandatory Access Control
 
+- Discretionary Access Control is all or nothing
+- More fine grained classification often required
+	- Data and users classified into security classes
+- Most commercial DBMSs only use Discretionary Access Control
+- 

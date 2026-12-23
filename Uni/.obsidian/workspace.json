@@ -15,7 +15,10 @@
               "state": {
                 "file": "Computer Science/Year 2/Term 1/CS258 Database Systems/Lectures/L20 Database Security.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "L20 Database Security"
