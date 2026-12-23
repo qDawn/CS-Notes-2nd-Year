@@ -153,3 +153,17 @@ GRANT SELECT on species_names_marine TO website
 
 ## Propagation Limit
 
+- Some DBMSs allow users to impose horizontqal and vertical limits on propagation
+	- Not supported by SQL
+- Horizontal Limit
+	- an account given GRANT OPTION can grant the privilege to at most i other accounts
+- Vertical Limit
+	- An account given a privilege with vertical propagation limit of j can only grant the privilege with a vertical limit smaller than j
+	- Vertical limit of 0 equivalent to having no GRANT OPTION
+
+### Example
+
+![[Pasted image 20261223030737.png]]
+
+## Mandatory Access Control
+
