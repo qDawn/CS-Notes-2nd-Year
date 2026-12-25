@@ -182,5 +182,14 @@ GRANT SELECT on species_names_marine TO website
 Top Secret (TS) $\geq$ Secret (S) $\geq$ Classified (C) $\geq$ Unclassified(U)
 
 - Apply a securit level (TS,S,C,U) to each
-	- subject(user, account, program) - class (S)
+	- subject(user, account, program) - class (S)   also called 'clearance' of S
 	- object(relation, tuple, column, view, operation) - class(O)
+- These restrictions also enforced:
+	- Simple Security: S is not allowed to read O unless:
+		- class(S) $\geq$ class(O) 
+		- "no read up"
+	- Confinement: S is not allowed to write O unless:
+		- class(O) $\geq$ class(S)
+		- "No write down"
+
+## Multi-Level Security
