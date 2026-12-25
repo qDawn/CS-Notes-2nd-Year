@@ -193,3 +193,47 @@ Top Secret (TS) $\geq$ Secret (S) $\geq$ Classified (C) $\geq$ Unclassified(U)
 		- "No write down"
 
 ## Multi-Level Security
+
+- To incorporate multi-level security into the relational DB model
+	- Assign security classifications to attributes
+- But also have a 'Tuple Classification' (TC)
+- TC = highest of all attribute classifications within the tuple
+- Multi-level relation schema
+	- $R(A_{1},C_{1},\dots,A_{n},C_{n},TC)$
+- Multiple tuples can exist at different classifications
+	- 'Apparent key' - attributes that would form the key in a regular relation
+		- The real key incorporates the tuple's classification
+	- Multiple tupels with the same apparent key: 'Polyinstantiation'
+
+![[Pasted image 20261225214234.png]]
+
+![[Pasted image 20261225214247.png]]
+![[Pasted image 20261225214310.png]]
+![[Pasted image 20261225214319.png]]
+
+### What would happen if a user with clearance U tried to add a tuple for BC?
+
+- Can't refuse to add it - would give away the existence of BC at a higher level
+	- Spoiling confidentiality
+- Can't replace the BC tuple - would mean a U user could overwrite data
+	- Spoiling integrity
+- So we need to add it anyway - hence Polyinstantiation
+
+### Extra notes
+
+- Filtering adds extra NULL values where classification is higher than clearance
+- All attributes from the apparent key must be non-NULL and must have the same security classification within the individual tuple
+- All other attributes must have greater or identical classification
+	- So a user can see the key if they are permitted to see any of the tuple
+
+## MAC vs DAC
+
+- DAC more flexible, so more suitable in many domains
+- DAC vulnerable to attacks, such as embedded Trojan horses
+- DAC has no mechanism to control how information used once it has been accessed by authorised users
+- MAC prevents illegal flows of information
+- MAC rigid, requires security classification
+- In most situations,DAC gives a better trade-off between security and applicability
+- But, for application areas where info control is paramount (e.g. military,government) MAC is a necessity
+
+## Role-Based Access Control (RBAC)
