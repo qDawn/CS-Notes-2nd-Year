@@ -171,4 +171,16 @@ GRANT SELECT on species_names_marine TO website
 - More fine grained classification often required
 	- Data and users classified into security classes
 - Most commercial DBMSs only use Discretionary Access Control
-- 
+- DBMS vendors have special version of their RDBMS for 
+	- Government, Military, Corporate
+	- Typical Classification
+		- Top Secret (TS) $\geq$ Secret (S) $\geq$ Classified (C) $\geq$ Unclassified(U)
+- Mandatory AC can be combined with Discretionary AC
+
+## Bell-LaPadula Model
+
+Top Secret (TS) $\geq$ Secret (S) $\geq$ Classified (C) $\geq$ Unclassified(U)
+
+- Apply a securit level (TS,S,C,U) to each
+	- subject(user, account, program) - class (S)
+	- object(relation, tuple, column, view, operation) - class(O)
