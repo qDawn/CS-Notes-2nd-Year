@@ -316,3 +316,39 @@ Top Secret (TS) $\geq$ Secret (S) $\geq$ Classified (C) $\geq$ Unclassified(U)
 		- Only if the porgram's class is as low as that of the segment
 
 ## Explicit vs Implicit Flow 
+
+- Explicit
+	- Direct assignments
+	- $l = h \mod 2;$
+- Implicit
+	- Involve conditionals
+	- $h = h \mod 2$
+	- $l=0$
+	- $if (h==1) \text{ then } l =1$ 
+- In both cases, we end up with $l=h\mod 2$ 
+- If $h=1$, then memory access control could pick up $l=1$ as illegal
+
+## Oracle Label-Based Security
+
+- Oracle Label-Based Security
+	- Allows row-level access control
+	- Users and data have labels representing access control policies
+	- Policies executed every time a table/view is queried
+	- Developers can build applications using label-based access control
+- Virtual Private Databases (VPD)
+	- Each DB Object is bound to a security policy
+	- Security policies are procedures stored in the database
+	- Execution of a policy adds a predicate (WHERE clause) to the user's SQL statement, thus modifying the user's data access
+		- This is transparent to the user
+- Label contains information about the security level
+	- optionally about compartments (e.g. FIN,CHEM)
+	- and groups (e.g. WR,WR_SAL)
+		- can form a hierarchy (WR includes WR_SAL)
+			- WR
+				- WR_SAL
+
+![[Pasted image 20261226213227.png]]
+
+![[Pasted image 20261226213235.png]]
+
+![[Pasted image 20261226213242.png]]
