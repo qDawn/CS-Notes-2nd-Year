@@ -237,3 +237,19 @@ Top Secret (TS) $\geq$ Secret (S) $\geq$ Classified (C) $\geq$ Unclassified(U)
 - But, for application areas where info control is paramount (e.g. military,government) MAC is a necessity
 
 ## Role-Based Access Control (RBAC)
+
+- Roles represent groups of users, assigned to a role
+- Used in large-scale enterprises as well as web applications
+	- Can be used with MAC or DAC
+- Roles can be created and destroyed
+	- CREATE ROLE... and DESTROY ROLE ..
+- Privileges are given to roles or revoked from them
+	- GRANT SELECT ON T1 TO Role1
+- Roles can be arranged in a hierarchy
+	- GRANT ROLE role1 TO jonny
+	- GRANT ROLE employee TO manager
+		- Now managers inherit all the permisssions of employees
+
+## Statistical Databases
+
+- Statistical/ Aggregated data
