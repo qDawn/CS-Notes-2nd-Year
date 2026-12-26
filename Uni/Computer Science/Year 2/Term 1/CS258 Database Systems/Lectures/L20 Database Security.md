@@ -252,4 +252,67 @@ Top Secret (TS) $\geq$ Secret (S) $\geq$ Classified (C) $\geq$ Unclassified(U)
 
 ## Statistical Databases
 
-- Statistical/ Aggregated data
+- Statistical/ Aggregated data about populations (subgroups)
+	- Preventing direct access to confidential data about individuals
+- How is this achieved?
+	- Prohibit queries that retrieve individual rows
+	- Only statistical aggregate functions allowed
+		- Averages, sums, counts, maxima, etc.
+	- Queries only concern populations
+	- Population is a set of tuples that satisfy some condition
+		- e.g. City = 'Coventry' AND Occupation = 'Lecturer'
+
+## Inference
+
+- But, series of statistical queries may reveal values of individuals 
+	- Inference attack
+- Particularly if we can identify a small population
+	- Via a COUNT query with a suitable condition
+	- SELECT COUNT (*) FROM PERSON WHERE \<condition\> 
+	- SELECT AVG(income) FROM PERSON WHERE \<condition\>
+- If I want to find salary of someone I know
+	- Live in a small village(city field)
+	- Have an unusualy occupation
+	- Keep adding conditions until I get a count of 1
+	- Then request the average of those with that condition
+## Inference control
+
+- What can we do about inference attacks?
+	- Establish a threshold on population size
+	- Prohibit repeated queries aobut the same population
+	- Partition records into larger groups
+		- Allow queries on complete groups or sets of groups
+			- But not their subsets
+	- Introduce inaccuracies(noise) into the results
+		- e.g. randomised response..
+
+## Randomised Response
+
+- Idea: Insert noise to ensure plausible deniability
+- When collecting/ recording sensitive data
+	- Something with a binary value
+		- Did person 'cheat'? Have a disease?
+	- Still need to know true population of 'cheaters'
+- For each tuple before recording true value, flip a coin
+	- If heads, record Truth
+	- If tails, record YES
+- Analysis:
+	- 50% will get TAILS, so 50% of YES is useless
+	- If p is the percentage of NO, overall correct NO percentagae is 2p
+
+## Flow control
+
+- A flow between X and Y happens when a program reads from X and writes into Y
+- Flow policies
+	- Regulate distribution/flow of information among accessible objects
+	- Specify the channels along which information is allowed to move
+- Crude Binary Classification
+	- Two classes of information: confidential (C) and non-confidential (N)
+	- Allow all flows except from C to N
+- Assign security class to each program/ memory region
+	- Program reads a memory segment
+		- Only if the program's security class is as high as that of the segment
+	- Program writes toa memory segment
+		- Only if the porgram's class is as low as that of the segment
+
+## Explicit vs Implicit Flow 
