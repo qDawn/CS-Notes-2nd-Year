@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Computer Science/Year 2/Term 1/CS258 Database Systems/Lectures/L20 Database Security.md",
+                "file": "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L2 Conditional Probability, Chain Rule & Independence.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "L20 Database Security"
+              "title": "L2 Conditional Probability, Chain Rule & Independence"
             }
           }
         ]
@@ -83,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 452.5,
-    "collapsed": true
+    "width": 452.5
   },
   "right": {
     "id": "a0b8bdcd4365e6ad",
@@ -203,41 +202,40 @@
   },
   "active": "a05fe4453d6b52a8",
   "lastOpenFiles": [
-    "Pasted image 20261226213242.png",
-    "Pasted image 20261226213235.png",
-    "Pasted image 20261226213227.png",
-    "Pasted image 20261225214319.png",
-    "Pasted image 20261225214310.png",
-    "Pasted image 20261225214247.png",
-    "Pasted image 20261225214234.png",
+    "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L1 Sample Spaces, Axioms & Intersecting Events.md",
+    "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L2 Conditional Probability, Chain Rule & Independence.md",
+    "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L9 Joint & Conditional Continuous R.V.s.md",
+    "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L8 Continuous Random Variables & Memorylessness.md",
+    "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L7 Variance, Higher Moments, Random Sums & Inequalities.md",
+    "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L6 Conditional Expectation & Simpson's Paradox.md",
+    "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L4 Discrete Random Variables & Standard Distributions.md",
+    "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L3 Law of Total Probability & Bayes' Law.md",
+    "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L0 Introduction.md",
+    "Computer Science/Year 2/Term 1/CS258 Database Systems/Lectures/L20 Database Security.md",
+    "Computer Science/Year 2/Term 1/CS258 Database Systems/Diagrams & Media/Pasted image 20261226213242.png",
+    "Computer Science/Year 2/Term 1/CS258 Database Systems/Diagrams & Media/Pasted image 20261226213235.png",
+    "Computer Science/Year 2/Term 1/CS258 Database Systems/Diagrams & Media/Pasted image 20261226213227.png",
+    "Computer Science/Year 2/Term 1/CS258 Database Systems/Diagrams & Media/Pasted image 20261225214319.png",
+    "Computer Science/Year 2/Term 1/CS258 Database Systems/Diagrams & Media/Pasted image 20261225214310.png",
+    "Computer Science/Year 2/Term 1/CS258 Database Systems/Diagrams & Media/Pasted image 20261225214247.png",
+    "Computer Science/Year 2/Term 1/CS258 Database Systems/Diagrams & Media/Pasted image 20261225214234.png",
     "Computer Science/Year 2/Term 1/CS258 Database Systems/Diagrams & Media/Pasted image 20261223030737.png",
     "Computer Science/Year 2/Term 1/CS258 Database Systems/Diagrams & Media/Pasted image 20261222194858.png",
     "Computer Science/Year 2/Term 1/CS258 Database Systems/Diagrams & Media/Pasted image 20261222194843.png",
-    "Computer Science/Year 2/Term 1/CS258 Database Systems/Diagrams & Media/Pasted image 20261221183405.png",
     "Computer Science/Year 2/Term 1/CS258 Database Systems/Lectures/L19 Prepared Statements.md",
-    "Computer Science/Year 2/Term 1/CS258 Database Systems/Lectures/L20 Database Security.md",
     "Computer Science/Year 2/Term 1/CS260 Algorithms/CW/CW2.md",
     "Computer Science/Year 2/Term 1/CS260 Algorithms/CW",
     "Computer Science/Year 2/Term 1/CS276 Video Game Design and Dev/Lectures/L4 - Loops.md",
     "Computer Science/Year 2/Term 1/CS276 Video Game Design and Dev/Lectures/L1 Introduction.md",
     "Computer Science/Year 2/Term 1/CS276 Video Game Design and Dev/Coursework/GDD.md",
-    "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L2 Conditional Probability, Chain Rule & Independence.md",
-    "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L1 Sample Spaces, Axioms & Intersecting Events.md",
     "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L10 Normal Distribution, CLT & The Poisson Process.md",
-    "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L9 Joint & Conditional Continuous R.V.s.md",
     "Computer Science/Year 2/Term 1/CS260 Algorithms/Lectures/L6 Divide and Conquer.md",
     "Computer Science/Year 2/Term 1/CS260 Algorithms/Lectures/L7 Dynamic Programming.md",
     "Computer Science/Year 2/Term 1/CS258 Database Systems/Coursework/cs258-assessment-2026-2.pdf",
     "Computer Science/Year 2/Term 1/CS258 Database Systems/Coursework/Notes.md",
-    "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L0 Introduction.md",
     "Computer Science/Year 2/Term 1/CS258 Database Systems/Lectures/L18 Relational Calculus.md",
     "Dashboard/Plan.canvas",
-    "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L8 Continuous Random Variables & Memorylessness.md",
-    "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L7 Variance, Higher Moments, Random Sums & Inequalities.md",
-    "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L6 Conditional Expectation & Simpson's Paradox.md",
     "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L5 Joint Discrete R.V.s, Expectation & Linearity.md",
-    "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L4 Discrete Random Variables & Standard Distributions.md",
-    "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L3 Law of Total Probability & Bayes' Law.md",
     "Computer Science/Year 2/Term 1/CS258 Database Systems/Coursework/Plan.md",
     "Computer Science/Year 2/Term 1/CS258 Database Systems/Lectures/L17 Relational Algebra.md",
     "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Problem Set/Problem Set 5.md",

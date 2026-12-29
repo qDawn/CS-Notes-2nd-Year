@@ -1,4 +1,4 @@
-## Conditional Probability: Shirnking the sample space
+## Conditional Probability: Shrinking the sample space
 
 When we learn that event F has occurred (P{F} > 0), F becomes our new universe. Any sample point outside F is ruled out, and we divide by P(F) so the new probabilities sum to 1:
 $$P(E\mid F) = \frac{P(E \cap F)}{P(F)}$$
