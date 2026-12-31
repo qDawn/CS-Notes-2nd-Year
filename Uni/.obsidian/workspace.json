@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L2 Conditional Probability, Chain Rule & Independence.md",
+                "file": "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L3 Law of Total Probability & Bayes' Law.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "L2 Conditional Probability, Chain Rule & Independence"
+              "title": "L3 Law of Total Probability & Bayes' Law"
             }
           }
         ]
@@ -83,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 452.5
+    "width": 452.5,
+    "collapsed": true
   },
   "right": {
     "id": "a0b8bdcd4365e6ad",
@@ -202,8 +203,8 @@
   },
   "active": "a05fe4453d6b52a8",
   "lastOpenFiles": [
-    "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L1 Sample Spaces, Axioms & Intersecting Events.md",
     "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L2 Conditional Probability, Chain Rule & Independence.md",
+    "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L1 Sample Spaces, Axioms & Intersecting Events.md",
     "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L9 Joint & Conditional Continuous R.V.s.md",
     "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L8 Continuous Random Variables & Memorylessness.md",
     "Computer Science/Year 2/Term 1/CS275 Probability and Statistics/Lectures/L7 Variance, Higher Moments, Random Sums & Inequalities.md",
